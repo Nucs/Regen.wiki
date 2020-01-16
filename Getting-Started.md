@@ -1,0 +1,1 @@
+Please check out our [getting started](https://github.com/Nucs/Regen/blob/master/TUTORIAL.md) page.
